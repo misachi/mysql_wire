@@ -1,0 +1,15 @@
+[package]
+name = "mysql_auth"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+sha2 = "0.10"
+rsa = "0.9"
+sha1 = "0.10"  # Provides the Sha1 hashing type
+rand = "0.8"   # Provides the thread_rng() random number generator
+clap = { version = "4.5.48", features = ["derive"] }
+
+[lib]
+name = "mysql_auth"
+path = "src/auth.rs"
